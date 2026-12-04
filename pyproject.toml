@@ -1,0 +1,22 @@
+[project]
+name = "advent-of-code"
+version = "0.1.0"
+description = "Advent of Code solutions, several languages per year"
+requires-python = ">=3.14"
+dependencies = [
+    "advent-of-code-data>=2.2.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff==0.17.6",
+    "ty==1.1.0",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py314"
+
+[tool.ruff.lint]
+# the defaults (pyflakes, pycodestyle errors) plus imports sorted, pyupgrade and bugbear
+extend-select = ["I", "UP", "B"]

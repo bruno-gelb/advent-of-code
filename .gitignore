@@ -1,0 +1,20 @@
+# puzzle inputs: the author asks not to publish them. aocd caches them in ~/.config/aocd/,
+# this is a safety net for any copy made inside the repo
+/inputs/
+*.input
+input.txt
+
+# the session cookie
+.env
+token
+
+# personal, never in git
+/CLAUDE.md
+/.claude/settings.local.json
+
+# rebuilt automatically
+.venv/
+__pycache__/
+.ruff_cache/
+node_modules/
+.DS_Store
