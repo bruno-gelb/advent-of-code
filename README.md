@@ -14,6 +14,8 @@ My solutions to [Advent of Code](https://adventofcode.com), sometimes in several
 
 One folder per year, one folder per language inside it, one folder per day inside that.
 
+2026 in TypeScript is a challenge with its own rules: [2026/ts](2026/ts/README.md).
+
 ## No inputs here
 
 Puzzle inputs and puzzle texts aren't in this repo: the author of Advent of Code
@@ -31,6 +33,14 @@ Put your session cookie (from the browser's devtools, the `session` cookie on ad
 `~/.config/aocd/token`, or in the `AOC_SESSION` environment variable.
 
 ## Checks
+
+A [pre-commit](https://pre-commit.com) hook runs the three checks below before each commit. Install it once after `uv sync`:
+
+```bash
+uv run pre-commit install
+```
+
+Run them by hand on the whole repo with `uv run pre-commit run --all-files`, or one by one:
 
 ```bash
 uv run ruff check
